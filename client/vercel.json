@@ -1,0 +1,8 @@
+{
+    "rewrites": [
+        {
+            "source": "/api/(.*)",
+            "destination": "https://ai-investor-8f45.onrender.com/api/$1"
+        }
+    ]
+}
